@@ -11,7 +11,20 @@
     {
       "Path": "Main.xaml",
       "SortBy": 0,
-      "VariablesSectionElementsOrder": [],
+      "VariablesSectionElementsOrder": [
+        "eyesight&Sequence_2",
+        "chestXRay&Sequence_2",
+        "hearing&Sequence_2",
+        "speech&Sequence_2",
+        "skin&Sequence_2",
+        "colorBlindness&Sequence_2",
+        "marksOfIdentification&Sequence_2",
+        "weight&Sequence_2",
+        "height&Sequence_2",
+        "department&Sequence_2",
+        "gender&Sequence_2",
+        "dateOfBirth&Sequence_2"
+      ],
       "ArgumentsSectionElementsOrder": null,
       "ConstantsSectionElementsOrder": null,
       "AddedNamespaces": null

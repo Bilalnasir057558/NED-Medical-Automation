@@ -1,0 +1,268 @@
+﻿{
+  "Metadata": {
+    "Id": "0d766cf3-9c5c-479e-a282-6babed7c55f3",
+    "Kind": "FormIo"
+  },
+  "DesignProperties": {
+    "Title": "Medical Form",
+    "Theme": "Cosmo",
+    "ShowInTaskbar": true,
+    "ShowMargin": true,
+    "CustomStyle": ""
+  },
+  "Data": {
+    "components": [
+      {
+        "label": "Name",
+        "tableView": true,
+        "key": "name",
+        "type": "textfield",
+        "input": true
+      },
+      {
+        "label": "Father Name",
+        "tableView": true,
+        "key": "fatherName",
+        "type": "textfield",
+        "input": true
+      },
+      {
+        "label": "Roll Number",
+        "tableView": true,
+        "key": "rollNumber",
+        "type": "textfield",
+        "input": true
+      },
+      {
+        "label": "Date of Birth",
+        "tableView": false,
+        "datePicker": {
+          "disableWeekends": false,
+          "disableWeekdays": false
+        },
+        "enableMinDateInput": false,
+        "enableMaxDateInput": false,
+        "key": "dateOfBirth",
+        "type": "datetime",
+        "input": true,
+        "widget": {
+          "type": "calendar",
+          "displayInTimezone": "viewer",
+          "locale": "en",
+          "useLocaleSettings": false,
+          "allowInput": true,
+          "mode": "single",
+          "enableTime": true,
+          "noCalendar": false,
+          "format": "yyyy-MM-dd hh:mm a",
+          "hourIncrement": 1,
+          "minuteIncrement": 1,
+          "time_24hr": false,
+          "minDate": null,
+          "disableWeekends": false,
+          "disableWeekdays": false,
+          "maxDate": null
+        }
+      },
+      {
+        "label": "Gender",
+        "optionsLabelPosition": "right",
+        "inline": false,
+        "tableView": false,
+        "defaultValue": "Male",
+        "values": [
+          {
+            "label": "Male",
+            "value": "Male",
+            "shortcut": ""
+          },
+          {
+            "label": "Female",
+            "value": "Female",
+            "shortcut": ""
+          }
+        ],
+        "key": "gender",
+        "type": "radio",
+        "input": true
+      },
+      {
+        "label": "Department",
+        "tableView": true,
+        "key": "department",
+        "type": "textfield",
+        "input": true
+      },
+      {
+        "label": "Height",
+        "tableView": true,
+        "key": "height",
+        "type": "textfield",
+        "input": true
+      },
+      {
+        "label": "Weight",
+        "tableView": true,
+        "key": "weight",
+        "type": "textfield",
+        "input": true
+      },
+      {
+        "label": "Marks of Identification",
+        "tableView": true,
+        "key": "marksOfIdentification",
+        "type": "textfield",
+        "input": true
+      },
+      {
+        "label": "Eyesight",
+        "tableView": true,
+        "key": "eyesight",
+        "type": "textfield",
+        "input": true
+      },
+      {
+        "label": "Color Blindness",
+        "optionsLabelPosition": "right",
+        "inline": false,
+        "tableView": false,
+        "values": [
+          {
+            "label": "yes",
+            "value": "yes",
+            "shortcut": ""
+          },
+          {
+            "label": "no",
+            "value": "no",
+            "shortcut": ""
+          }
+        ],
+        "key": "colorBlindness",
+        "type": "radio",
+        "input": true,
+        "defaultValue": "no"
+      },
+      {
+        "label": "Skin",
+        "optionsLabelPosition": "right",
+        "inline": false,
+        "tableView": false,
+        "values": [
+          {
+            "label": "normal",
+            "value": "normal",
+            "shortcut": ""
+          },
+          {
+            "label": "deformed",
+            "value": "deformed",
+            "shortcut": ""
+          }
+        ],
+        "key": "skin",
+        "type": "radio",
+        "input": true,
+        "defaultValue": "normal"
+      },
+      {
+        "label": "Speech",
+        "optionsLabelPosition": "right",
+        "inline": false,
+        "tableView": false,
+        "values": [
+          {
+            "label": "Normal",
+            "value": "normal",
+            "shortcut": ""
+          },
+          {
+            "label": "Abnormal",
+            "value": "abnormal",
+            "shortcut": ""
+          }
+        ],
+        "key": "speech",
+        "type": "radio",
+        "input": true,
+        "defaultValue": "normal"
+      },
+      {
+        "label": "Hearing",
+        "optionsLabelPosition": "right",
+        "inline": false,
+        "tableView": false,
+        "values": [
+          {
+            "label": "Good",
+            "value": "good",
+            "shortcut": ""
+          },
+          {
+            "label": "Poor",
+            "value": "poor",
+            "shortcut": ""
+          }
+        ],
+        "key": "hearing",
+        "type": "radio",
+        "input": true,
+        "defaultValue": "good"
+      },
+      {
+        "label": "Chest X-Ray",
+        "optionsLabelPosition": "right",
+        "inline": false,
+        "tableView": false,
+        "defaultValue": "satisfactory",
+        "values": [
+          {
+            "label": "Satisfactory",
+            "value": "satisfactory",
+            "shortcut": ""
+          },
+          {
+            "label": "Abnormal",
+            "value": "abnormal",
+            "shortcut": ""
+          }
+        ],
+        "key": "chestXRay",
+        "type": "radio",
+        "input": true
+      },
+      {
+        "label": "Conclusion",
+        "optionsLabelPosition": "right",
+        "inline": false,
+        "tableView": false,
+        "values": [
+          {
+            "label": "Fit",
+            "value": "fit",
+            "shortcut": ""
+          },
+          {
+            "label": "Refer to Admission Committee",
+            "value": "referToAdmissionCommittee",
+            "shortcut": ""
+          }
+        ],
+        "key": "conclusion",
+        "type": "radio",
+        "input": true,
+        "defaultValue": "fit"
+      },
+      {
+        "label": "Submit",
+        "showValidations": false,
+        "disableOnInvalid": true,
+        "tableView": false,
+        "key": "submit",
+        "type": "button",
+        "input": true,
+        "saveOnEnter": false
+      }
+    ]
+  }
+}
