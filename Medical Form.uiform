@@ -5,7 +5,7 @@
   },
   "DesignProperties": {
     "Title": "Medical Form",
-    "Width": 600,
+    "Width": 500,
     "Height": 600,
     "Theme": "Flatly",
     "ShowInTaskbar": true,
