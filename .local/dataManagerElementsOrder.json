@@ -12,6 +12,8 @@
       "Path": "Main.xaml",
       "SortBy": 0,
       "VariablesSectionElementsOrder": [
+        "conclusion&Sequence_2",
+        "dt&Sequence_3",
         "eyesight&Sequence_2",
         "chestXRay&Sequence_2",
         "hearing&Sequence_2",
